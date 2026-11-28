@@ -1,0 +1,181 @@
+model,seed,family,severity,detection_rate
+SVM,0,random_data_loss,0.1000,0.8438
+SVM,0,random_data_loss,0.2000,1.0000
+SVM,0,random_data_loss,0.3000,1.0000
+SVM,0,structured_coverage_loss,0.1000,1.0000
+SVM,0,structured_coverage_loss,0.2000,1.0000
+SVM,0,structured_coverage_loss,0.3000,1.0000
+SVM,0,calibration_error,0.1000,0.2396
+SVM,0,calibration_error,0.2000,0.5417
+SVM,0,calibration_error,0.3000,0.6979
+SVM,0,contamination,0.1000,0.4375
+SVM,0,contamination,0.2000,0.9375
+SVM,0,contamination,0.3000,1.0000
+Random forest,0,random_data_loss,0.1000,1.0000
+Random forest,0,random_data_loss,0.2000,1.0000
+Random forest,0,random_data_loss,0.3000,1.0000
+Random forest,0,structured_coverage_loss,0.1000,1.0000
+Random forest,0,structured_coverage_loss,0.2000,1.0000
+Random forest,0,structured_coverage_loss,0.3000,1.0000
+Random forest,0,calibration_error,0.1000,0.2917
+Random forest,0,calibration_error,0.2000,0.4583
+Random forest,0,calibration_error,0.3000,0.5729
+Random forest,0,contamination,0.1000,0.4062
+Random forest,0,contamination,0.2000,0.7604
+Random forest,0,contamination,0.3000,0.9792
+1D CNN,0,random_data_loss,0.1000,0.9479
+1D CNN,0,random_data_loss,0.2000,1.0000
+1D CNN,0,random_data_loss,0.3000,1.0000
+1D CNN,0,structured_coverage_loss,0.1000,1.0000
+1D CNN,0,structured_coverage_loss,0.2000,1.0000
+1D CNN,0,structured_coverage_loss,0.3000,1.0000
+1D CNN,0,calibration_error,0.1000,0.5938
+1D CNN,0,calibration_error,0.2000,0.9062
+1D CNN,0,calibration_error,0.3000,0.9479
+1D CNN,0,contamination,0.1000,0.7812
+1D CNN,0,contamination,0.2000,1.0000
+1D CNN,0,contamination,0.3000,1.0000
+SVM,1,random_data_loss,0.1000,0.8438
+SVM,1,random_data_loss,0.2000,1.0000
+SVM,1,random_data_loss,0.3000,1.0000
+SVM,1,structured_coverage_loss,0.1000,1.0000
+SVM,1,structured_coverage_loss,0.2000,1.0000
+SVM,1,structured_coverage_loss,0.3000,1.0000
+SVM,1,calibration_error,0.1000,0.2396
+SVM,1,calibration_error,0.2000,0.5417
+SVM,1,calibration_error,0.3000,0.6979
+SVM,1,contamination,0.1000,0.4375
+SVM,1,contamination,0.2000,0.9375
+SVM,1,contamination,0.3000,1.0000
+Random forest,1,random_data_loss,0.1000,1.0000
+Random forest,1,random_data_loss,0.2000,1.0000
+Random forest,1,random_data_loss,0.3000,1.0000
+Random forest,1,structured_coverage_loss,0.1000,1.0000
+Random forest,1,structured_coverage_loss,0.2000,1.0000
+Random forest,1,structured_coverage_loss,0.3000,1.0000
+Random forest,1,calibration_error,0.1000,0.2188
+Random forest,1,calibration_error,0.2000,0.3125
+Random forest,1,calibration_error,0.3000,0.3333
+Random forest,1,contamination,0.1000,0.3021
+Random forest,1,contamination,0.2000,0.7083
+Random forest,1,contamination,0.3000,0.8750
+1D CNN,1,random_data_loss,0.1000,0.9896
+1D CNN,1,random_data_loss,0.2000,1.0000
+1D CNN,1,random_data_loss,0.3000,1.0000
+1D CNN,1,structured_coverage_loss,0.1000,1.0000
+1D CNN,1,structured_coverage_loss,0.2000,1.0000
+1D CNN,1,structured_coverage_loss,0.3000,1.0000
+1D CNN,1,calibration_error,0.1000,0.5417
+1D CNN,1,calibration_error,0.2000,0.8542
+1D CNN,1,calibration_error,0.3000,0.8958
+1D CNN,1,contamination,0.1000,0.7708
+1D CNN,1,contamination,0.2000,1.0000
+1D CNN,1,contamination,0.3000,1.0000
+SVM,2,random_data_loss,0.1000,0.8438
+SVM,2,random_data_loss,0.2000,1.0000
+SVM,2,random_data_loss,0.3000,1.0000
+SVM,2,structured_coverage_loss,0.1000,1.0000
+SVM,2,structured_coverage_loss,0.2000,1.0000
+SVM,2,structured_coverage_loss,0.3000,1.0000
+SVM,2,calibration_error,0.1000,0.2396
+SVM,2,calibration_error,0.2000,0.5417
+SVM,2,calibration_error,0.3000,0.6979
+SVM,2,contamination,0.1000,0.4375
+SVM,2,contamination,0.2000,0.9375
+SVM,2,contamination,0.3000,1.0000
+Random forest,2,random_data_loss,0.1000,1.0000
+Random forest,2,random_data_loss,0.2000,1.0000
+Random forest,2,random_data_loss,0.3000,1.0000
+Random forest,2,structured_coverage_loss,0.1000,1.0000
+Random forest,2,structured_coverage_loss,0.2000,1.0000
+Random forest,2,structured_coverage_loss,0.3000,1.0000
+Random forest,2,calibration_error,0.1000,0.3438
+Random forest,2,calibration_error,0.2000,0.5625
+Random forest,2,calibration_error,0.3000,0.7188
+Random forest,2,contamination,0.1000,0.4688
+Random forest,2,contamination,0.2000,0.8542
+Random forest,2,contamination,0.3000,0.9792
+1D CNN,2,random_data_loss,0.1000,0.9583
+1D CNN,2,random_data_loss,0.2000,1.0000
+1D CNN,2,random_data_loss,0.3000,1.0000
+1D CNN,2,structured_coverage_loss,0.1000,0.9896
+1D CNN,2,structured_coverage_loss,0.2000,1.0000
+1D CNN,2,structured_coverage_loss,0.3000,1.0000
+1D CNN,2,calibration_error,0.1000,0.5000
+1D CNN,2,calibration_error,0.2000,0.7708
+1D CNN,2,calibration_error,0.3000,0.8542
+1D CNN,2,contamination,0.1000,0.7812
+1D CNN,2,contamination,0.2000,1.0000
+1D CNN,2,contamination,0.3000,1.0000
+SVM,3,random_data_loss,0.1000,0.8438
+SVM,3,random_data_loss,0.2000,1.0000
+SVM,3,random_data_loss,0.3000,1.0000
+SVM,3,structured_coverage_loss,0.1000,1.0000
+SVM,3,structured_coverage_loss,0.2000,1.0000
+SVM,3,structured_coverage_loss,0.3000,1.0000
+SVM,3,calibration_error,0.1000,0.2396
+SVM,3,calibration_error,0.2000,0.5417
+SVM,3,calibration_error,0.3000,0.6979
+SVM,3,contamination,0.1000,0.4375
+SVM,3,contamination,0.2000,0.9375
+SVM,3,contamination,0.3000,1.0000
+Random forest,3,random_data_loss,0.1000,1.0000
+Random forest,3,random_data_loss,0.2000,1.0000
+Random forest,3,random_data_loss,0.3000,1.0000
+Random forest,3,structured_coverage_loss,0.1000,1.0000
+Random forest,3,structured_coverage_loss,0.2000,1.0000
+Random forest,3,structured_coverage_loss,0.3000,1.0000
+Random forest,3,calibration_error,0.1000,0.2604
+Random forest,3,calibration_error,0.2000,0.4583
+Random forest,3,calibration_error,0.3000,0.5208
+Random forest,3,contamination,0.1000,0.4167
+Random forest,3,contamination,0.2000,0.7604
+Random forest,3,contamination,0.3000,0.9167
+1D CNN,3,random_data_loss,0.1000,1.0000
+1D CNN,3,random_data_loss,0.2000,1.0000
+1D CNN,3,random_data_loss,0.3000,1.0000
+1D CNN,3,structured_coverage_loss,0.1000,1.0000
+1D CNN,3,structured_coverage_loss,0.2000,1.0000
+1D CNN,3,structured_coverage_loss,0.3000,1.0000
+1D CNN,3,calibration_error,0.1000,0.5521
+1D CNN,3,calibration_error,0.2000,0.8333
+1D CNN,3,calibration_error,0.3000,0.9062
+1D CNN,3,contamination,0.1000,0.8021
+1D CNN,3,contamination,0.2000,1.0000
+1D CNN,3,contamination,0.3000,1.0000
+SVM,4,random_data_loss,0.1000,0.8438
+SVM,4,random_data_loss,0.2000,1.0000
+SVM,4,random_data_loss,0.3000,1.0000
+SVM,4,structured_coverage_loss,0.1000,1.0000
+SVM,4,structured_coverage_loss,0.2000,1.0000
+SVM,4,structured_coverage_loss,0.3000,1.0000
+SVM,4,calibration_error,0.1000,0.2396
+SVM,4,calibration_error,0.2000,0.5417
+SVM,4,calibration_error,0.3000,0.6979
+SVM,4,contamination,0.1000,0.4375
+SVM,4,contamination,0.2000,0.9375
+SVM,4,contamination,0.3000,1.0000
+Random forest,4,random_data_loss,0.1000,1.0000
+Random forest,4,random_data_loss,0.2000,1.0000
+Random forest,4,random_data_loss,0.3000,1.0000
+Random forest,4,structured_coverage_loss,0.1000,1.0000
+Random forest,4,structured_coverage_loss,0.2000,1.0000
+Random forest,4,structured_coverage_loss,0.3000,1.0000
+Random forest,4,calibration_error,0.1000,0.2917
+Random forest,4,calibration_error,0.2000,0.5104
+Random forest,4,calibration_error,0.3000,0.5938
+Random forest,4,contamination,0.1000,0.4479
+Random forest,4,contamination,0.2000,0.7812
+Random forest,4,contamination,0.3000,0.9688
+1D CNN,4,random_data_loss,0.1000,0.9583
+1D CNN,4,random_data_loss,0.2000,1.0000
+1D CNN,4,random_data_loss,0.3000,1.0000
+1D CNN,4,structured_coverage_loss,0.1000,1.0000
+1D CNN,4,structured_coverage_loss,0.2000,1.0000
+1D CNN,4,structured_coverage_loss,0.3000,1.0000
+1D CNN,4,calibration_error,0.1000,0.5208
+1D CNN,4,calibration_error,0.2000,0.8333
+1D CNN,4,calibration_error,0.3000,0.9062
+1D CNN,4,contamination,0.1000,0.8021
+1D CNN,4,contamination,0.2000,0.9896
+1D CNN,4,contamination,0.3000,1.0000
